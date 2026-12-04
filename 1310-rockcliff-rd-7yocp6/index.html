@@ -476,7 +476,7 @@ footer b{color:var(--on-deep);font-family:var(--f-display);letter-spacing:.08em;
         <div class="unitbox">
           <span class="eyebrow" style="margin-bottom:8px">Unit prices for additional work</span>
           <div class="ptable"><table><tbody id="unitRows"></tbody></table></div>
-          <p class="unitnote" style="margin-top:10px">Used only if we find more than the allowances cover, and only after we show you photos and you approve. If less is needed, you pay only for what we use.</p>
+          <p class="unitnote" id="unitFoot" style="margin-top:10px">Used only if we find more than the allowances cover, and only after we show you photos and you approve. If less is needed, you pay only for what we use.</p>
         </div>
       </div>
       <div>
@@ -590,14 +590,14 @@ const P = {
     {name:"New shoreline wall, about 200 ft", d:"Sheet piling driven behind the existing wall from a barge, removal of the old wall, new stone face built to City of Austin code (about $1,500 per foot). Final price after the engineered design.", p:[0,300000]}
   ],
   unitPrices:[
-    ["Flowable fill, pumped and placed","per cubic yard",250],
-    ["Select fill, placed and compacted","per cubic yard",90],
-    ["Washed rock, placed","per ton",105],
-    ["Non-woven filter fabric, installed","per square foot",4],
-    ["Additional hand digging and labor","per man-hour",90],
-    ["Extra pump day (if a second pour is needed)","per day",1750],
-    ["Repair beyond the 181 ft, same scope","per linear foot",400],
-    ["New wall beyond the 200 ft budget","per linear foot",1500]
+    ["Flowable fill, pumped and placed","per cubic yard",250,0],
+    ["Select fill, placed and compacted","per cubic yard",90,0],
+    ["Washed rock, placed","per ton",105,0],
+    ["Non-woven filter fabric, installed","per square foot",4,0],
+    ["Additional hand digging and labor","per man-hour",90,0],
+    ["Extra pump day (if a second pour is needed)","per day",1750,0],
+    ["Repair beyond the 181 ft, same scope","per linear foot",400,0],
+    ["New wall beyond the 200 ft budget","per linear foot",1500,1]
   ],
   units:["The repair price covers the allowances shown above. See the unit prices below for anything beyond them.",
          "The new wall is priced at about $1,500 per foot over about 200 ft. The final price follows the engineered design and confirmed length."],
@@ -654,7 +654,8 @@ function renderPrice(){
   $("#totalSub").textContent=`${P.tiers[t]}: ${P.tierNote[t].toLowerCase()}. Valid for ${P.validDays} days from ${fmtDate(P.date)}.`;
   $("#payList").innerHTML=P.payments.map((p,i)=>`<li><b>${p.pct}%</b><span>${esc(p.label[t])}</span><span>${money(pa[i])}</span></li>`).join("");
   $("#unitNote").textContent=P.units[t];
-  $("#unitRows").innerHTML=P.unitPrices.map(([n,u,v])=>`<tr><td></td><td><b>${esc(n)}</b><br><span style="color:var(--muted);font-size:13.5px;font-weight:400">${esc(u)}</span></td><td>${money(v)}</td></tr>`).join("");
+  $("#unitFoot").hidden=!!t;
+  $("#unitRows").innerHTML=P.unitPrices.filter(r=>r[3]===t).map(([n,u,v])=>`<tr><td></td><td><b>${esc(n)}</b><br><span style="color:var(--muted);font-size:13.5px;font-weight:400">${esc(u)}</span></td><td>${money(v)}</td></tr>`).join("");
   $("#signTitle").textContent=`Shoreline Wall · ${P.tiers[t]}`;
   $("#signTotal").textContent=money(grand(),true);
   if(window.__setHref)window.__setHref();
