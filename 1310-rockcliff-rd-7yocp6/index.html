@@ -504,12 +504,12 @@ const P = {
     ["Length","About 140 ft along the water","About 200 ft, including returns and the boat slip"],
     ["Life expectancy","Several years; the old wall stays in place and keeps aging","Decades; built to current code"],
     ["Permit","Simpler repair permit (confirmed with the City and LCRA)","Full City of Austin site plan and building permit with engineered plans, up to 6 months"],
-    ["Access","From the yard with a small excavator","From a barge on the lake"],
+    ["Access","Hand work from the yard","From a barge on the lake"],
     ["Pricing basis","Time and materials against stated allowances","Planning budget per foot until engineered"]
   ],
   keys:[
     ["Site protection","Tree and planting-bed protection, silt curtain in the water, and erosion controls before we dig."],
-    ["Open the settled areas","Excavate behind the wall where it has sunk, about 2 ft wide and 3 ft deep on average, hand-digging near the tree roots."],
+    ["Open the settled areas","Dig out by hand behind the wall where it has sunk, about 2 ft wide and 3 ft deep on average, working around the tree roots."],
     ["Flowable fill","A cement and sand mix pumped into the voids under and behind the wall. It flows into every gap and sets up solid, plugging the paths the water uses."],
     ["Filter fabric","Non-woven fabric behind the wall lets water drain through without carrying the soil with it."],
     ["Rock and fill","Washed rock and select fill placed and compacted to rebuild the ground behind the wall."],
@@ -517,7 +517,7 @@ const P = {
   ],
   scope:[
     {name:"Site protection and mobilization", d:"Mobilize, tree and landscape protection, silt curtain and erosion controls", p:[5650,0]},
-    {name:"Excavate the settled areas", d:"About 140 ft behind the wall, about 2 ft wide by 3 ft deep on average; hand digging at tree roots", p:[12425,0]},
+    {name:"Dig out the settled areas", d:"By hand, about 140 ft behind the wall, about 2 ft wide by 3 ft deep on average, working around the tree roots", p:[12425,0]},
     {name:"Flowable fill (allowance: 20 cubic yards)", d:"Cement and sand flowable fill pumped into the voids under and behind the wall", p:[12625,0]},
     {name:"Rock and select fill (allowance: 20 cubic yards)", d:"Washed rock and select fill placed and compacted behind the wall", p:[5575,0]},
     {name:"Filter fabric", d:"Non-woven filter fabric behind the wall, about 700 square feet", p:[2025,0]},
@@ -527,7 +527,7 @@ const P = {
   units:["Additional work beyond the allowances, at these unit prices: flowable fill $250 per cubic yard placed · select fill $90 per cubic yard placed · washed rock $105 per ton placed. If fewer yards are needed, you pay only for what we use.",
          "The new wall is priced at about $1,500 per foot over about 200 ft. The final price follows the engineered design and confirmed length."],
   payments:[
-    {pct:40, label:"Excavation (repair) or sheet piling (new wall) complete"},
+    {pct:40, label:"Digging (repair) or sheet piling (new wall) complete"},
     {pct:40, label:"Fill and rock (repair) or new wall face (new wall) complete"},
     {pct:20, label:"Final completion and walkthrough"}
   ],
@@ -536,18 +536,18 @@ const P = {
   timeline:[
     {when:"Now", t:"Choose and approve", d:"Pick the repair or the new wall. We mark the settled areas with you and prepare the contract."},
     {when:"Permit", t:"City of Austin and LCRA", d:"We confirm who has jurisdiction since the recent de-annexation and file the permit."},
-    {when:"On site", t:"Construction", d:"Repair: protect, excavate, fill the voids, fabric, rock and fill. New wall: sheet piling from the barge, remove the old wall, build the new face.", pay:"Draw 1 · Draw 2"},
+    {when:"On site", t:"Construction", d:"Repair: protect, dig out by hand, fill the voids, fabric, rock and fill. New wall: sheet piling from the barge, remove the old wall, build the new face.", pay:"Draw 1 · Draw 2"},
     {when:"Completion", t:"Final walkthrough", d:"Final grade and cleanup, then we walk the finished shoreline with you and hand over the photo report.", pay:"Draw 3"}
   ],
   why:{
-    stats:[["Marine","Waterfront construction specialists"],["Barge-based","In-water work without tearing up your yard"],["Documented","Daily photos and reports on every job"]],
+    stats:[["Marine","Waterfront construction specialists"],["Hand-dug","Careful digging around your tree roots and planting beds"],["Documented","Daily photos and reports on every job"]],
     points:[["Root cause first","We fill the voids that cause the settling instead of patching the surface."],
             ["Protects what's there","Trees, planting beds and the boathouse are protected throughout."],
             ["No deposit","You pay in three draws as the work gets done."],
             ["Fully insured","Workers' comp, general liability and marine coverage. Certificates come with the contract."]]
   },
   warranty:"Lakeside Structures Inc. warrants its workmanship for one (1) year from substantial completion under normal use. The repair fills the voids we find and stops the washout behind the existing wall, but the existing wall itself is not replaced and keeps aging. Flood damage isn't covered.",
-  exclusions:["Permit fees, billed at cost","Engineering, survey and sealed drawings (required for the new wall)","Structural inspection or repair of the house, boathouse or sidewalk","Tree trimming, sod and irrigation repair","Barge mobilization for the repair, if yard access isn't available","Material beyond the allowances, billed at the unit prices shown"],
+  exclusions:["Permit fees, billed at cost","Engineering, survey and sealed drawings (required for the new wall)","Structural inspection or repair of the house, boathouse or sidewalk","Tree trimming, sod and irrigation repair","Material beyond the allowances, billed at the unit prices shown"],
   notes:["Repair quantities are allowances based on what we could see before opening the ground. Voids can run deeper; we document anything extra with photos and review it with you before adding material.","A Lake Austin drawdown would show the full extent of the washout. If one is scheduled before work starts, we'll recommend timing the work around it.","The new wall price is a planning budget. City of Austin rules no longer allow new vertical walls on Lake Austin, so the new face is a sloped or stepped stone design that lets wildlife pass and breaks up the waves."]
 };
 /* helpers */
