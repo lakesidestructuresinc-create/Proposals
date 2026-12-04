@@ -543,23 +543,23 @@ const P = {
   units:["Additional work beyond the allowances, at these unit prices: flowable fill $250 per cubic yard placed · select fill $90 per cubic yard placed · washed rock $105 per ton placed. If fewer yards are needed, you pay only for what we use.",
          "The new wall is priced at about $1,500 per foot over about 200 ft. The final price follows the engineered design and confirmed length."],
   payments:[
-    {pct:40, label:"Digging (repair) or sheet piling (new wall) complete"},
-    {pct:40, label:"Fill and rock (repair) or new wall face (new wall) complete"},
+    {pct:30, label:"Deposit at contract signing"},
+    {pct:50, label:"Voids filled and rock placed (repair) or sheet piling and wall face in (new wall)"},
     {pct:20, label:"Final completion and walkthrough"}
   ],
-  offer:{title:"No deposit", body:"You're billed in three progress draws as the work is completed. Invoices are due net 10."},
+  offer:{title:"30% deposit", body:"30% at signing reserves your start date and covers materials and mobilization. The balance is billed in two progress draws as the work is completed, due net 10."},
   tlLede:"The repair takes about 6 to 8 working days on site once the permit path is confirmed. The new wall follows a City of Austin site plan review, which can take up to 6 months. Rain days don't count.",
   timeline:[
-    {when:"Now", t:"Choose and approve", d:"Pick the repair or the new wall. We mark the settled areas with you and prepare the contract."},
+    {when:"Now", t:"Choose and approve", d:"Pick the repair or the new wall. We mark the settled areas with you and prepare the contract.", pay:"30% deposit"},
     {when:"Permit", t:"City of Austin and LCRA", d:"We confirm who has jurisdiction since the recent de-annexation and file the permit."},
-    {when:"On site", t:"Construction", d:"Repair: protect, dig out by hand, fill the voids, fabric, rock and fill. New wall: sheet piling from the barge, remove the old wall, build the new face.", pay:"Draw 1 · Draw 2"},
-    {when:"Completion", t:"Final walkthrough", d:"Final grade and cleanup, then we walk the finished shoreline with you and hand over the photo report.", pay:"Draw 3"}
+    {when:"On site", t:"Construction", d:"Repair: protect, dig out by hand, fill the voids, fabric, rock and fill. New wall: sheet piling from the barge, remove the old wall, build the new face.", pay:"Progress draw (50%)"},
+    {when:"Completion", t:"Final walkthrough", d:"Final grade and cleanup, then we walk the finished shoreline with you and hand over the photo report.", pay:"Final draw (20%)"}
   ],
   why:{
     stats:[["Marine","Waterfront construction specialists"],["Hand-dug","Careful digging around your tree roots and planting beds"],["Documented","Daily photos and reports on every job"]],
     points:[["Root cause first","We fill the voids that cause the settling instead of patching the surface."],
             ["Protects what's there","Trees, planting beds and the boathouse are protected throughout."],
-            ["No deposit","You pay in three draws as the work gets done."],
+            ["Clear payments","30% deposit at signing, the rest in two draws as the work gets done."],
             ["Fully insured","Workers' comp, general liability and marine coverage. Certificates come with the contract."]]
   },
   warranty:"Lakeside Structures Inc. warrants its workmanship for one (1) year from substantial completion under normal use. The repair fills the voids we find and stops the washout behind the existing wall, but the existing wall itself is not replaced and keeps aging. Flood damage isn't covered.",
@@ -604,7 +604,7 @@ function renderPage(){
   $("#heroEyebrow").textContent=`${C.name} · Proposal`;
   $("#heroLede").textContent=P.lede;
   $("#heroMeta").innerHTML=`<span>Prepared for <b>${esc(P.client.name)}</b></span><span>Property <b>${esc(P.client.property)}</b></span><span>Date <b>${fmtDate(P.date)}</b></span>`;
-  $("#heroStats").innerHTML=[[money(base(0)),"Repair, about 140 ft"],[money(base(1)),"New wall budget, about 200 ft"],["2 options","Repair · New wall"],["No deposit","Billed in 3 progress draws"]].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+  $("#heroStats").innerHTML=[[money(base(0)),"Repair, about 140 ft"],[money(base(1)),"New wall budget, about 200 ft"],["2 options","Repair · New wall"],["30% deposit","Balance in 2 progress draws"]].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
   $("#ovBody").innerHTML=P.overview.map(p=>`<p>${esc(p)}</p>`).join("")+`<p class="sig"><b>${esc(C.rep)}</b>, ${esc(C.name)}<br>${esc(C.phone)} · ${esc(C.web)}</p>`;
   $("#benefits").innerHTML=P.benefits.map(b=>`<div class="benefit">${ICON[b.icon]}<h3>${esc(b.t)}</h3><p>${esc(b.d)}</p></div>`).join("");
   $("#cmpRows").innerHTML=P.cmp.map(([h,a,b])=>`<tr><th scope="row">${esc(h)}</th><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join("")
