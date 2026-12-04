@@ -602,9 +602,9 @@ const P = {
   units:["The repair price covers the allowances shown above. See the unit prices below for anything beyond them.",
          "The new wall is priced at about $1,500 per foot over about 200 ft. The final price follows the engineered design and confirmed length."],
   payments:[
-    {pct:30, label:"Deposit at contract signing"},
-    {pct:50, label:"Voids filled and rock placed (repair) or sheet piling and wall face in (new wall)"},
-    {pct:20, label:"Final completion and walkthrough"}
+    {pct:30, label:["Deposit at contract signing","Deposit at contract signing"]},
+    {pct:50, label:["Digging complete and voids filled with flowable fill","Sheet piling driven and old wall removed"]},
+    {pct:20, label:["Rock, fabric, final grade and walkthrough","New wall face complete and final walkthrough"]}
   ],
   offer:{title:"30% deposit", body:"30% at signing reserves your start date and covers materials and mobilization. The balance is billed in two progress draws as the work is completed, due net 10."},
   tlLede:"The repair takes about 6 to 8 working days on site once the permit path is confirmed. The new wall follows a City of Austin site plan review, which can take up to 6 months. Rain days don't count.",
@@ -652,7 +652,7 @@ function renderPrice(){
   $("#totalLbl").textContent=t?"Planning budget":"Total investment";
   $("#totalBig").textContent=money(grand());
   $("#totalSub").textContent=`${P.tiers[t]}: ${P.tierNote[t].toLowerCase()}. Valid for ${P.validDays} days from ${fmtDate(P.date)}.`;
-  $("#payList").innerHTML=P.payments.map((p,i)=>`<li><b>${p.pct}%</b><span>${esc(p.label)}</span><span>${money(pa[i])}</span></li>`).join("");
+  $("#payList").innerHTML=P.payments.map((p,i)=>`<li><b>${p.pct}%</b><span>${esc(p.label[t])}</span><span>${money(pa[i])}</span></li>`).join("");
   $("#unitNote").textContent=P.units[t];
   $("#unitRows").innerHTML=P.unitPrices.map(([n,u,v])=>`<tr><td></td><td><b>${esc(n)}</b><br><span style="color:var(--muted);font-size:13.5px;font-weight:400">${esc(u)}</span></td><td>${money(v)}</td></tr>`).join("");
   $("#signTitle").textContent=`Shoreline Wall · ${P.tiers[t]}`;
