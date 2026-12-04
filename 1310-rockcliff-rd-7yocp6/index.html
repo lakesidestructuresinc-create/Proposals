@@ -362,6 +362,27 @@ footer b{color:var(--on-deep);font-family:var(--f-display);letter-spacing:.08em;
 .plan-keys li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;font-size:14.5px;color:var(--muted);display:flex;gap:10px;align-items:flex-start}
 .plan-keys li i{flex:none;width:18px;height:18px;border-radius:3px;margin-top:3px}
 .plan-keys b{display:block;color:var(--ink)}
+.secfig svg{min-width:640px}
+.siteplan .wl{stroke:var(--steel);stroke-width:1.5;stroke-dasharray:6 4}
+.siteplan .bed{stroke:var(--muted);stroke-width:1.2}
+.siteplan .oldwall{fill:none;stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 3}
+.siteplan .dotf{fill:var(--muted);opacity:.55}
+.siteplan .drain{stroke:none}
+.siteplan .bedding{stroke:var(--muted);stroke-width:.6}
+.siteplan .blk{fill:#d9c9a0;stroke:#6b5a2e;stroke-width:1.2}
+.siteplan .fab{fill:none;stroke:var(--accent-ink);stroke-width:2;stroke-dasharray:5 3}
+.siteplan .rip{fill:#b8b2a6;stroke:var(--muted);stroke-width:.8}
+.siteplan .ripc{fill:#9d978b;stroke:var(--muted);stroke-width:.6}
+.siteplan .sheet{fill:var(--steel);stroke:var(--plan-line);stroke-width:.6}
+.siteplan .tie{stroke:var(--steel);stroke-width:2}
+.siteplan .dead{fill:#a9a9a9;stroke:var(--plan-line);stroke-width:.8}
+.siteplan .slope{stroke:var(--accent-ink);stroke-width:1.2;stroke-dasharray:3 3}
+.siteplan .grade{stroke:#6b8f4e;stroke-width:3}
+.siteplan .lead line,.siteplan .ldr{stroke:var(--muted);stroke-width:.8}
+.siteplan .lb{font-size:11px;fill:var(--ink)}
+.keys2{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.keys2 li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;font-size:14.5px;color:var(--muted)}
+.keys2 b{display:block;color:var(--ink);font-family:var(--f-display);font-size:19px;text-transform:uppercase;font-weight:600;margin-bottom:3px}
 .unitbox{margin-top:22px}
 .slipnote{margin-top:16px;background:var(--steel-soft);border-left:4px solid var(--accent);border-radius:var(--r);padding:14px 18px;font-size:15.5px}
 .slipnote b{display:block;font-family:var(--f-display);font-size:20px;text-transform:uppercase;margin-bottom:2px}
@@ -372,7 +393,7 @@ footer b{color:var(--on-deep);font-family:var(--f-display);letter-spacing:.08em;
   <div class="wrap">
     <a class="brand-logo" href="#" aria-label="Lakeside Structures Inc."><img src="logo.png" alt="Lakeside Structures Inc." width="218" height="34"></a>
     <nav class="nav" aria-label="Sections">
-      <a href="#overview">Overview</a><a href="#site">Your wall</a><a href="#plan">Site plan</a><a href="#aerial">Drone photos</a><a href="#options">Options</a><a href="#investment">Investment</a><a href="#timeline">Timeline</a>
+      <a href="#overview">Overview</a><a href="#site">Your wall</a><a href="#plan">Site plan</a><a href="#aerial">Drone photos</a><a href="#options">Options</a><a href="#newwall">New wall</a><a href="#investment">Investment</a><a href="#timeline">Timeline</a>
     </nav>
     <a class="btn btn-accent" href="#accept">Approve</a>
   </div>
@@ -464,6 +485,47 @@ footer b{color:var(--on-deep);font-family:var(--f-display);letter-spacing:.08em;
   </div>
 </section>
 
+<section id="newwall" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">New wall option</span><h2 class="h2">Built to City of Austin rules for Lake Austin</h2>
+      <p class="lede">The City no longer allows new vertical walls on the open lake. The new wall is a stepped limestone face that breaks up wave energy, lets turtles and wildlife move along the shore, and is held from behind by steel sheet piling so the yard can't wash out again.</p></div>
+    <div class="siteplan secfig">
+<svg viewBox="0 0 800 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Typical cross-section of the new wall: stepped limestone blocks at no steeper than 45 degrees, rock riprap toe, filter fabric and drain rock, steel sheet piling with tie rod to a deadman behind">
+<defs><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" class="dotf"/><circle cx="6" cy="6" r="1.3" class="dotf"/></pattern>
+<marker id="ar2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" class="arh"/></marker></defs>
+<rect x="0" y="0" width="800" height="330" class="land"/>
+<rect x="0" y="0" width="800" height="90" fill="var(--surface)"/>
+<polygon points="0,90 430,90 430,126 394,126 394,162 358,162 358,130 0,130" fill="var(--surface)"/><polygon points="0,130 358,130 358,212 0,212" class="water"/>
+<line x1="0" y1="130" x2="358" y2="130" class="wl"/><text x="12" y="124" class="sm">Normal lake level</text>
+<text x="60" y="175" class="lbl">LAKE AUSTIN</text>
+<line x1="0" y1="212" x2="300" y2="212" class="bed"/><text x="12" y="228" class="sm">Lake bottom</text>
+<rect x="500" y="90" width="22" height="122" class="oldwall"/><text x="496" y="236" text-anchor="end" class="sm">old wall</text><text x="496" y="248" text-anchor="end" class="sm">removed</text>
+<polygon points="394,198 394,162 430,162 430,126 466,126 466,90 532,90 532,212 394,212" fill="url(#dots)" class="drain"/>
+<polygon points="340,198 420,198 420,214 340,214" fill="url(#dots)" class="bedding"/>
+<rect x="358" y="162" width="36" height="36" class="blk"/><rect x="394" y="126" width="36" height="36" class="blk"/><rect x="430" y="90" width="36" height="36" class="blk"/>
+<path d="M394 198 V162 H430 V126 H466 V90" class="fab"/>
+<path d="M290 214 L300 196 L314 190 L326 192 L336 184 L352 186 L360 198 L358 214 Z" class="rip"/>
+<circle cx="306" cy="203" r="6" class="ripc"/><circle cx="322" cy="200" r="7" class="ripc"/><circle cx="340" cy="196" r="6" class="ripc"/><circle cx="314" cy="210" r="5" class="ripc"/><circle cx="334" cy="208" r="6" class="ripc"/>
+<rect x="532" y="84" width="7" height="200" class="sheet"/>
+<rect x="539" y="100" width="10" height="12" class="sheet"/>
+<line x1="549" y1="106" x2="700" y2="106" class="tie"/><rect x="700" y="94" width="14" height="40" class="dead"/>
+<line x1="358" y1="198" x2="466" y2="90" class="slope"/>
+<text x="378" y="122" class="dt" transform="rotate(-45 378 122)">45° max</text>
+<line x1="539" y1="90" x2="800" y2="90" class="grade"/><text x="740" y="82" text-anchor="end" class="sm">Lawn, back to existing grade</text>
+<line x1="448" y1="104" x2="500" y2="44" class="ldr"/>
+<text x="504" y="36" class="lb">2 × 2 × 5 ft limestone blocks,</text><text x="504" y="50" class="lb">each course stepped back</text>
+<line x1="330" y1="192" x2="250" y2="262" class="ldr"/><text x="246" y="276" text-anchor="end" class="lb">Rock riprap toe, keyed</text><text x="246" y="290" text-anchor="end" class="lb">below the lake bottom</text>
+<line x1="380" y1="206" x2="380" y2="296" class="ldr"/><text x="384" y="300" class="lb">Crushed rock bedding</text>
+<line x1="470" y1="170" x2="600" y2="230" class="ldr"/><text x="604" y="234" class="lb">Drain rock + filter fabric</text>
+<line x1="536" y1="270" x2="600" y2="270" class="ldr"/><text x="604" y="268" class="lb">Steel sheet piling,</text><text x="604" y="282" class="lb">driven below scour</text>
+<text x="707" y="150" text-anchor="middle" class="lb">Tie rod to</text><text x="707" y="164" text-anchor="middle" class="lb">buried deadman</text>
+<text x="12" y="320" class="sm">Typical section for proposal only · final dimensions, depths and steel sizes per the engineer's sealed plans</text>
+</svg>
+    </div>
+    <ul class="keys2" id="codeKeys"></ul>
+  </div>
+</section>
+
 <section id="investment" class="alt">
   <div class="wrap">
     <div class="sec-head"><span class="eyebrow">Investment</span><h2 class="h2">Pick your option</h2>
@@ -552,11 +614,11 @@ const P = {
   date:"2026-12-03", validDays:30,
   lede:"Stop the soil loss behind your Lake Austin shoreline wall. Two options: a repair that fills the voids and stops the settling, or a new wall built to current code that keeps your shoreline where it is today.",
   tiers:["Repair","New wall"],
-  tierNote:["Allowance-based, final bill on actual quantities","Planning budget, final price after engineering"],
+  tierNote:["Allowance-based, final bill on actual quantities","Lump sum budget, confirmed once the engineered plans are approved"],
   overview:[
     "The ground behind the wall has been settling for the last few years. The sidewalk started cracking about two years ago, and there is now a sinkhole near the fence line. Your priority is to keep the lot, keep the house safe, and avoid spending more than the situation calls for.",
     "The wall face is still standing. The problem is behind and under it: waves and boat wakes push water under the wall, and every wave carries a little soil back out. That leaves voids, and the ground above them sinks. Fixing the face alone won't stop it; the voids have to be found and filled.",
-    "We are offering two options. The repair digs out the settled areas, fills the voids with flowable fill and rebuilds the ground behind the wall. The new wall drives sheet piling behind the existing wall first, so no ground is lost, then replaces the old wall with a new stone face built to City of Austin code."
+    "We are offering two options. The repair digs out the settled areas, fills the voids with flowable fill and rebuilds the ground behind the wall. The new wall drives steel sheet piling behind the existing wall first, so no ground is lost, then replaces the old wall with a stepped limestone face that meets City of Austin rules for Lake Austin."
   ],
   benefits:[
     {icon:"shield", t:"Stops the washout", d:"Flowable fill plugs the voids under and behind the wall so the waves can't keep pulling soil out."},
@@ -565,12 +627,22 @@ const P = {
     {icon:"stair", t:"A path to a new wall", d:"If you'd rather fix it once, the new wall option keeps your shoreline in place for the long term."}
   ],
   cmp:[
-    ["What it fixes","Fills the voids and stops the settling behind the existing wall","Replaces the wall: sheet piling behind it, then a new stone face"],
-    ["Length","About 181 ft: 151 ft facing the lake plus 15 ft on each side of the boat slip","About 200 ft, including returns (boat slip excluded)"],
-    ["Life expectancy","Several years; the old wall stays in place and keeps aging","Decades; built to current code"],
-    ["Permit","Simpler repair permit (confirmed with the City and LCRA)","Full City of Austin site plan and building permit with engineered plans, up to 6 months"],
+    ["What it fixes","Fills the voids and stops the settling behind the existing wall","Replaces the wall: steel sheet piling cutoff behind it, then a stepped limestone face with a rock toe"],
+    ["Length","About 181 ft: 151 ft facing the lake plus 15 ft on each side of the boat slip","Same 181 ft: 151 ft stepped face along the lake plus 15 ft on each side of the boat slip"],
+    ["Life expectancy","Several years; the old wall stays in place and keeps aging","Decades; engineered and built to current City code"],
+    ["Permit","Simpler repair permit (confirmed with the City and LCRA)","Full City of Austin site plan and building permit with engineer-sealed plans; LCRA coordination; review can take up to 6 months"],
     ["Access","Hand work from the yard","From a barge on the lake"],
-    ["Pricing basis","Time and materials against stated allowances","Planning budget per foot until engineered"]
+    ["Pricing basis","Time and materials against stated allowances","Lump sum budget at about $1,500 per foot; confirmed after the engineered plans"]
+  ],
+  codeKeys:[
+    ["No steeper than 45 degrees","City code doesn't allow a new wall steeper than 45 degrees for any part more than 1 ft tall on the open lake. Each block course steps back at least as far as it is tall."],
+    ["Vertical only in the boat slip","Vertical walls are still allowed in a man-made boat slip under 50 ft wide, so the 15 ft slip side walls can stay vertical. The engineer documents the slip as man-made."],
+    ["Natural stone outside, steel inside","Limestone and rock on the lake side, corrosion-protected steel sheet piling and tie rods inside, as the City's shoreline criteria call for."],
+    ["Same shoreline, no land added","The new face sits on the existing wall line. Backfill only restores eroded ground; nothing is built out into the lake."],
+    ["Trees protected","Sheet piling is driven, not trenched, through the root zones. Tree survey, protection fencing and City arborist review are part of the permit."],
+    ["Clean water during the work","Turbidity curtain in the lake, erosion controls on land, and native plantings restored in the shoreline zone after the work, per the City's environmental criteria."],
+    ["Full permit, not an exemption","Replacing the whole wall is more than the 25% the City lets you repair without a site plan, so the new wall goes through a full site plan and building permit with engineer-sealed plans."],
+    ["Wildlife and waves","The stepped stone face breaks up boat wakes instead of bouncing them back, and gives turtles and other wildlife a way in and out of the water."]
   ],
   keys:[
     ["Site protection","Tree and planting-bed protection, silt curtain in the water, and erosion controls before we dig."],
@@ -587,7 +659,14 @@ const P = {
     {name:"Rock and select fill (allowance: 26 cubic yards)", d:"Washed rock and select fill placed and compacted behind the wall", p:[9625,0]},
     {name:"Filter fabric", d:"Non-woven filter fabric behind the wall, about 900 square feet", p:[3500,0]},
     {name:"Restore and clean up", d:"Topsoil, final grade, haul-off and cleanup", p:[7250,0]},
-    {name:"New shoreline wall, about 200 ft", d:"Sheet piling driven behind the existing wall from a barge, removal of the old wall, new stone face built to City of Austin code (about $1,500 per foot). Final price after the engineered design.", p:[0,300000]}
+    {name:"Engineering and permit documents", d:"Survey, tree survey, engineer-sealed plans and calculations, City of Austin site plan and building permit application, LCRA coordination (permit fees paid by the owner)", p:[0,18500]},
+    {name:"Mobilization and site protection", d:"Barge and equipment mobilization, turbidity curtain in the lake, erosion controls, tree protection fencing around root zones", p:[0,22000]},
+    {name:"Steel sheet piling cutoff, 181 ft", d:"Corrosion-protected steel sheet piling driven from the barge just behind the existing wall line, below scour depth, with steel walers and tie rods to buried deadmen. Driven, not trenched, through tree root zones", p:[0,76000]},
+    {name:"Remove the existing wall", d:"Remove the old wall, the bagged concrete and debris down to the lake bottom with the sheet piling holding the yard; haul off by barge", p:[0,14500]},
+    {name:"Stepped limestone face, 151 ft along the lake", d:"2 × 2 × 5 ft limestone blocks set in steps, each course set back at least as far as it is tall, so the face is never steeper than 45 degrees. Crushed rock bedding, filter fabric behind, rock riprap toe keyed below the lake bottom", p:[0,79000]},
+    {name:"Boat slip side walls, 15 ft each side", d:"Vertical steel sheet wall with a limestone cap, tied into the lake wall at each corner. Vertical walls are allowed in a man-made boat slip under 50 ft wide", p:[0,27000]},
+    {name:"Drainage and backfill", d:"Drain rock and filter fabric behind the new face, select fill compacted back to the existing grade. No land is added past the existing shoreline", p:[0,20000]},
+    {name:"Restoration and cleanup", d:"Topsoil and native plantings in the disturbed shoreline area as the City requires, final grade, cleanup and demobilization", p:[0,14500]}
   ],
   unitPrices:[
     ["Flowable fill, pumped and placed","per cubic yard",250,0],
@@ -597,21 +676,21 @@ const P = {
     ["Additional hand digging and labor","per man-hour",90,0],
     ["Extra pump day (if a second pour is needed)","per day",1750,0],
     ["Repair beyond the 181 ft, same scope","per linear foot",400,0],
-    ["New wall beyond the 200 ft budget","per linear foot",1500,1]
+    ["New wall beyond the 181 ft, same construction","per linear foot",1500,1]
   ],
   units:["The repair price covers the allowances shown above. See the unit prices below for anything beyond them.",
-         "The new wall is priced at about $1,500 per foot over about 200 ft. The final price follows the engineered design and confirmed length."],
+         "The new wall is priced at about $1,500 per foot over 181 ft. The engineer may adjust the design to meet the City's review; we confirm the price when the plans are approved, before any construction payment."],
   payments:[
     {pct:30, label:["Deposit at contract signing","Deposit at contract signing"]},
-    {pct:50, label:["Digging complete and voids filled with flowable fill","Sheet piling driven and old wall removed"]},
-    {pct:20, label:["Rock, fabric, final grade and walkthrough","New wall face complete and final walkthrough"]}
+    {pct:50, label:["Digging complete and voids filled with flowable fill","Sheet piling driven, old wall removed and lower block courses set"]},
+    {pct:20, label:["Rock, fabric, final grade and walkthrough","Limestone face, backfill, restoration and final walkthrough"]}
   ],
   offer:{title:"30% deposit", body:"30% at signing reserves your start date and covers materials and mobilization. The balance is billed in two progress draws as the work is completed, due net 10."},
-  tlLede:"The repair takes about 4 to 6 weeks on site, starting once the permit is issued. The new wall follows a City of Austin site plan review, which can take up to 6 months. Rain days don't count.",
+  tlLede:"The repair takes about 4 to 6 weeks on site, starting once the permit is issued. The new wall starts after the City of Austin site plan review, which can take up to 6 months, and takes about 10 to 12 weeks on site. Rain days and high water don't count.",
   timeline:[
     {when:"Now", t:"Choose and approve", d:"Pick the repair or the new wall. We mark the settled areas with you and prepare the contract.", pay:"30% deposit"},
     {when:"Permit", t:"City of Austin and LCRA", d:"We confirm who has jurisdiction since the recent de-annexation and file the permit."},
-    {when:"On site", t:"Construction", d:"Repair: protect, dig out by hand, fill the voids, fabric, rock and fill. New wall: sheet piling from the barge, remove the old wall, build the new face.", pay:"Progress draw (50%)"},
+    {when:"On site", t:"Construction", d:"Repair: protect, dig out by hand, fill the voids, fabric, rock and fill. New wall: sheet piling from the barge, remove the old wall, set the stepped limestone face and rock toe, then backfill.", pay:"Progress draw (50%)"},
     {when:"Completion", t:"Final walkthrough", d:"Final grade and cleanup, then we walk the finished shoreline with you and hand over the photo report.", pay:"Final draw (20%)"}
   ],
   why:{
@@ -622,7 +701,7 @@ const P = {
             ["Fully insured","Workers' comp, general liability and marine coverage. Certificates come with the contract."]]
   },
   warranty:"Lakeside Structures Inc. warrants its workmanship for one (1) year from substantial completion under normal use. The repair fills the voids we find and stops the washout behind the existing wall, but the existing wall itself is not replaced and keeps aging. Flood damage isn't covered.",
-  exclusions:["Any work inside the boat slip under the house, beyond the first 15 ft of each side wall (priced separately after the owner's structural engineer report)","Permit fees (paid by the owner)","Engineering, survey and sealed drawings (required for the new wall)","Structural engineering and inspection of the house and boat slip (hired by the owner)","Repair of the house or sidewalk","Tree trimming, sod and irrigation repair","Material beyond the allowances, billed at the unit prices shown"],
+  exclusions:["Any work inside the boat slip under the house, beyond the first 15 ft of each side wall (priced separately after the owner's structural engineer report)","Permit fees (paid by the owner)","Geotechnical borings or testing, if the engineer or City requires them","Engineering for the repair option (not required for the repair)","Structural engineering and inspection of the house and boat slip (hired by the owner)","Repair of the house or sidewalk","Tree trimming, sod and irrigation repair","Material beyond the allowances, billed at the unit prices shown"],
   notes:["The repair includes the first 15 ft of each boat slip side wall, up to the house. No work inside the boat slip under the house is included in either option. You will hire a structural engineer to evaluate the house and the boat slip; we will price the engineer's recommendations and present you with a separate price.","Repair quantities are allowances based on what we could see before opening the ground. Voids can run deeper; we document anything extra with photos and review it with you before adding material.","A Lake Austin drawdown would show the full extent of the washout. If one is scheduled before work starts, we'll recommend timing the work around it.","The new wall price is a planning budget. City of Austin rules no longer allow new vertical walls on Lake Austin, so the new face is a sloped or stepped stone design that lets wildlife pass and breaks up the waves."]
 };
 /* helpers */
@@ -665,11 +744,12 @@ function renderPage(){
   $("#heroEyebrow").textContent=`${C.name} · Proposal`;
   $("#heroLede").textContent=P.lede;
   $("#heroMeta").innerHTML=`<span>Prepared for <b>${esc(P.client.name)}</b></span><span>Property <b>${esc(P.client.property)}</b></span><span>Date <b>${fmtDate(P.date)}</b></span>`;
-  $("#heroStats").innerHTML=[[money(base(0)),"Repair, about 181 ft"],[money(base(1)),"New wall budget, about 200 ft"],["2 options","Repair · New wall"],["30% deposit","Balance in 2 progress draws"]].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+  $("#heroStats").innerHTML=[[money(base(0)),"Repair, about 181 ft"],[money(base(1)),"New wall, 181 ft"],["2 options","Repair · New wall"],["30% deposit","Balance in 2 progress draws"]].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
   $("#ovBody").innerHTML=P.overview.map(p=>`<p>${esc(p)}</p>`).join("")+`<p class="sig"><b>${esc(C.rep)}</b>, ${esc(C.name)}<br>${esc(C.phone)} · ${esc(C.web)}</p>`;
   $("#benefits").innerHTML=P.benefits.map(b=>`<div class="benefit">${ICON[b.icon]}<h3>${esc(b.t)}</h3><p>${esc(b.d)}</p></div>`).join("");
   $("#cmpRows").innerHTML=P.cmp.map(([h,a,b])=>`<tr><th scope="row">${esc(h)}</th><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join("")
     +`<tr class="pr"><th scope="row">Price</th><td class="num">${money(base(0))}</td><td class="num">${money(base(1))} <span style="font-size:14px;font-family:var(--f-body);font-weight:400;color:var(--muted)">budget</span></td></tr>`;
+  $("#codeKeys").innerHTML=P.codeKeys.map(([b,t])=>`<li><b>${esc(b)}</b>${esc(t)}</li>`).join("");
   $("#keys").innerHTML=P.keys.map(([b,s])=>`<li><b>${esc(b)}</b>${esc(s)}</li>`).join("");
   $("#tierPick").innerHTML=P.tiers.map((n,t)=>`<label class="tier"><input type="radio" name="tier" value="${t}" ${t===S.tier?"checked":""}><b>${n}</b><span>${money(base(t))}${t?" budget":""}</span></label>`).join("");
   $("#tierPick").onchange=e=>{S.tier=+e.target.value;renderPrice()};
