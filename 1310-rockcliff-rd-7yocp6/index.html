@@ -338,6 +338,8 @@ footer b{color:var(--on-deep);font-family:var(--f-display);letter-spacing:.08em;
 .gal figure a{display:block;width:100%;height:100%}
 .gal2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .unitbox{margin-top:22px}
+.slipnote{margin-top:16px;background:var(--steel-soft);border-left:4px solid var(--accent);border-radius:var(--r);padding:14px 18px;font-size:15.5px}
+.slipnote b{display:block;font-family:var(--f-display);font-size:20px;text-transform:uppercase;margin-bottom:2px}
 .unitbox .ptable td:first-child{width:12px;padding:0}
 @media (max-width:760px){.gal2{grid-template-columns:1fr}}
 </style>
@@ -411,6 +413,7 @@ footer b{color:var(--on-deep);font-family:var(--f-display);letter-spacing:.08em;
     <div class="sec-head"><span class="eyebrow">Your two options</span><h2 class="h2">Repair now, or replace the wall</h2>
       <p class="lede">The repair fills the voids and stops the settling at a modest cost. The new wall is the long-term answer and is built to current City of Austin code.</p></div>
     <div class="cmp-wrap"><table class="cmp"><thead><tr><th></th><th>Repair</th><th>New wall</th></tr></thead><tbody id="cmpRows"></tbody></table></div>
+    <div class="slipnote"><b>Boat slip not included</b> No work inside the boat slip under the house is included in either option. You will hire a structural engineer to evaluate the house and the boat slip; we will price the engineer&#39;s recommendations and present you with a separate price.</div>
   </div>
 </section>
 
@@ -524,7 +527,7 @@ const P = {
   ],
   cmp:[
     ["What it fixes","Fills the voids and stops the settling behind the existing wall","Replaces the wall: sheet piling behind it, then a new stone face"],
-    ["Length","About 140 ft along the water","About 200 ft, including returns and the boat slip"],
+    ["Length","About 140 ft along the water","About 200 ft, including returns (boat slip excluded)"],
     ["Life expectancy","Several years; the old wall stays in place and keeps aging","Decades; built to current code"],
     ["Permit","Simpler repair permit (confirmed with the City and LCRA)","Full City of Austin site plan and building permit with engineered plans, up to 6 months"],
     ["Access","Hand work from the yard","From a barge on the lake"],
@@ -580,8 +583,8 @@ const P = {
             ["Fully insured","Workers' comp, general liability and marine coverage. Certificates come with the contract."]]
   },
   warranty:"Lakeside Structures Inc. warrants its workmanship for one (1) year from substantial completion under normal use. The repair fills the voids we find and stops the washout behind the existing wall, but the existing wall itself is not replaced and keeps aging. Flood damage isn't covered.",
-  exclusions:["Permit fees, billed at cost","Engineering, survey and sealed drawings (required for the new wall)","Structural inspection or repair of the house, boathouse or sidewalk","Tree trimming, sod and irrigation repair","Material beyond the allowances, billed at the unit prices shown"],
-  notes:["Repair quantities are allowances based on what we could see before opening the ground. Voids can run deeper; we document anything extra with photos and review it with you before adding material.","A Lake Austin drawdown would show the full extent of the washout. If one is scheduled before work starts, we'll recommend timing the work around it.","The new wall price is a planning budget. City of Austin rules no longer allow new vertical walls on Lake Austin, so the new face is a sloped or stepped stone design that lets wildlife pass and breaks up the waves."]
+  exclusions:["Any work inside the boat slip under the house (priced separately after the owner's structural engineer report)","Permit fees, billed at cost","Engineering, survey and sealed drawings (required for the new wall)","Structural engineering and inspection of the house and boat slip (hired by the owner)","Repair of the house or sidewalk","Tree trimming, sod and irrigation repair","Material beyond the allowances, billed at the unit prices shown"],
+  notes:["No work inside the boat slip under the house is included in either option. You will hire a structural engineer to evaluate the house and the boat slip; we will price the engineer's recommendations and present you with a separate price.","Repair quantities are allowances based on what we could see before opening the ground. Voids can run deeper; we document anything extra with photos and review it with you before adding material.","A Lake Austin drawdown would show the full extent of the washout. If one is scheduled before work starts, we'll recommend timing the work around it.","The new wall price is a planning budget. City of Austin rules no longer allow new vertical walls on Lake Austin, so the new face is a sloped or stepped stone design that lets wildlife pass and breaks up the waves."]
 };
 /* helpers */
 const $=s=>document.querySelector(s);
