@@ -337,6 +337,30 @@ footer b{color:var(--on-deep);font-family:var(--f-display);letter-spacing:.08em;
 
 .gal figure a{display:block;width:100%;height:100%}
 .gal2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.siteplan{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px;overflow-x:auto}
+.siteplan svg{display:block;width:100%;min-width:640px;height:auto}
+.siteplan .water{fill:var(--water)} .siteplan .land{fill:var(--land)}
+.siteplan .roof{fill:url(#hx);stroke:var(--plan-line);stroke-width:1;stroke-dasharray:6 4;opacity:.9}
+.siteplan .excl{fill:var(--muted);opacity:.45;stroke:var(--plan-line);stroke-width:1}
+.siteplan .exline{stroke:var(--muted);stroke-width:2.5;opacity:.7}
+.siteplan .shed{fill:var(--surface);stroke:var(--plan-line);stroke-width:1}
+.siteplan .stair{fill:var(--surface);stroke:var(--plan-line);stroke-width:1}
+.siteplan .tread{stroke:var(--plan-line);stroke-width:.7}
+.siteplan .zone{fill:var(--accent);opacity:.35}
+.siteplan .wallrep{stroke:var(--accent-ink);stroke-width:5}
+.siteplan .dl{stroke:var(--steel);stroke-width:1.2} .siteplan .arh{fill:var(--steel)}
+.siteplan .dbg{fill:var(--water)}
+.siteplan .hatch-l{stroke:var(--muted);stroke-width:.8}
+.siteplan text{font-family:var(--f-mono);fill:var(--ink)}
+.siteplan .dt{font-size:12px;font-weight:500;fill:var(--steel)}
+.siteplan .lbl{font-size:11px;letter-spacing:.12em;fill:var(--muted)}
+.siteplan .sm{font-size:10.5px;fill:var(--muted)}
+.siteplan .zl{font-size:12px;font-weight:500;letter-spacing:.1em;fill:var(--accent-ink)}
+.siteplan .xl{font-size:11px;font-weight:500;letter-spacing:.08em;fill:var(--ink)}
+.plan-keys{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.plan-keys li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;font-size:14.5px;color:var(--muted);display:flex;gap:10px;align-items:flex-start}
+.plan-keys li i{flex:none;width:18px;height:18px;border-radius:3px;margin-top:3px}
+.plan-keys b{display:block;color:var(--ink)}
 .unitbox{margin-top:22px}
 .slipnote{margin-top:16px;background:var(--steel-soft);border-left:4px solid var(--accent);border-radius:var(--r);padding:14px 18px;font-size:15.5px}
 .slipnote b{display:block;font-family:var(--f-display);font-size:20px;text-transform:uppercase;margin-bottom:2px}
@@ -347,7 +371,7 @@ footer b{color:var(--on-deep);font-family:var(--f-display);letter-spacing:.08em;
   <div class="wrap">
     <a class="brand-logo" href="#" aria-label="Lakeside Structures Inc."><img src="logo.png" alt="Lakeside Structures Inc." width="218" height="34"></a>
     <nav class="nav" aria-label="Sections">
-      <a href="#overview">Overview</a><a href="#site">Your wall</a><a href="#aerial">Drone photos</a><a href="#options">Options</a><a href="#investment">Investment</a><a href="#timeline">Timeline</a>
+      <a href="#overview">Overview</a><a href="#site">Your wall</a><a href="#plan">Site plan</a><a href="#aerial">Drone photos</a><a href="#options">Options</a><a href="#investment">Investment</a><a href="#timeline">Timeline</a>
     </nav>
     <a class="btn btn-accent" href="#accept">Approve</a>
   </div>
@@ -392,6 +416,20 @@ footer b{color:var(--on-deep);font-family:var(--f-display);letter-spacing:.08em;
       <figure><img src="site-slip.jpg" alt="Boat slip walls under the house" loading="lazy"><figcaption>Boat slip walls</figcaption></figure>
       <figure><img src="site-yard.jpg" alt="Yard along the shoreline" loading="lazy"><figcaption>Yard behind the wall</figcaption></figure>
     </div>
+  </div>
+</section>
+
+<section id="plan">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Site plan</span><h2 class="h2">Where the work happens</h2>
+      <p class="lede">Drawn from our field measurements. The repair covers the two shoreline wall runs on either side of the boat slip, 151 ft in total.</p></div>
+    <div class="siteplan"><svg viewBox="0 0 800 345" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Site plan: 53 ft and 98 ft shoreline wall runs on either side of a 24 ft boat slip opening; boat slip not included"><defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" class="arh"/></marker><pattern id="hx" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch-l"/></pattern></defs><rect x="0" y="0" width="800" height="120" class="water"/><rect x="0" y="120" width="800" height="225" class="land"/><text x="400.0" y="22" text-anchor="middle" class="lbl">LAKE AUSTIN</text><rect x="262" y="120" width="96" height="188" class="water" /><rect x="246" y="180" width="160" height="128" class="roof" /><rect x="266" y="252" width="88" height="30" rx="3" class="dbg"/><text x="310" y="264" text-anchor="middle" class="lbl">HOUSE / DECK</text><text x="310" y="277" text-anchor="middle" class="lbl">OVER SLIP</text><rect x="246" y="120" width="16" height="56" class="excl" /><rect x="358" y="120" width="16" height="60" class="excl" /><line x1="262" y1="176" x2="262" y2="308" class="exline"/><line x1="358" y1="180" x2="358" y2="308" class="exline"/><line x1="262" y1="308" x2="358" y2="308" class="exline"/><rect x="226" y="176" width="20" height="20" class="shed" /><text x="222" y="192" text-anchor="end" class="sm">Shed kick-out</text><rect x="226" y="196" width="28" height="44" class="stair" /><line x1="226" y1="204.8" x2="254" y2="204.8" class="tread"/><line x1="226" y1="213.6" x2="254" y2="213.6" class="tread"/><line x1="226" y1="222.4" x2="254" y2="222.4" class="tread"/><line x1="226" y1="231.2" x2="254" y2="231.2" class="tread"/><text x="222" y="224" text-anchor="end" class="sm">Stairs</text><rect x="374" y="180" width="32" height="48" class="stair" /><line x1="374" y1="189.6" x2="406" y2="189.6" class="tread"/><line x1="374" y1="199.2" x2="406" y2="199.2" class="tread"/><line x1="374" y1="208.8" x2="406" y2="208.8" class="tread"/><line x1="374" y1="218.4" x2="406" y2="218.4" class="tread"/><text x="430" y="208" class="sm">Stairs</text><rect x="50" y="120" width="212" height="10.0" class="zone" /><rect x="358" y="120" width="392" height="10.0" class="zone" /><line x1="50" y1="120" x2="262" y2="120" class="wallrep"/><line x1="358" y1="120" x2="750" y2="120" class="wallrep"/><text x="138" y="148" text-anchor="middle" class="zl">REPAIR ZONE</text><text x="610" y="148" text-anchor="middle" class="zl">REPAIR ZONE</text><text x="610" y="168" text-anchor="middle" class="sm">Hand dig · flowable fill · fabric · rock</text><text x="310" y="140" text-anchor="middle" class="xl">BOAT SLIP</text><text x="310" y="153" text-anchor="middle" class="xl">NOT INCLUDED</text><line x1="50" y1="84" x2="262" y2="84" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/><line x1="50" y1="76" x2="50" y2="92" class="dl"/><line x1="262" y1="76" x2="262" y2="92" class="dl"/><rect x="132.0" y="75" width="48" height="16" rx="3" class="dbg"/><text x="156.0" y="88" text-anchor="middle" class="dt">53 ft</text><line x1="262" y1="84" x2="358" y2="84" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/><line x1="262" y1="76" x2="262" y2="92" class="dl"/><line x1="358" y1="76" x2="358" y2="92" class="dl"/><rect x="286.0" y="75" width="48" height="16" rx="3" class="dbg"/><text x="310.0" y="88" text-anchor="middle" class="dt">24 ft</text><line x1="358" y1="84" x2="750" y2="84" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/><line x1="358" y1="76" x2="358" y2="92" class="dl"/><line x1="750" y1="76" x2="750" y2="92" class="dl"/><rect x="530.0" y="75" width="48" height="16" rx="3" class="dbg"/><text x="554.0" y="88" text-anchor="middle" class="dt">98 ft</text><line x1="242" y1="120" x2="242" y2="176" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="236" y="152.0" text-anchor="end" class="dt">14 ft</text><line x1="380.0" y1="120" x2="380.0" y2="180" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="386.0" y="154.0" text-anchor="start" class="dt">15 ft</text><line x1="418" y1="180" x2="418" y2="308" class="dl" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="424" y="248.0" text-anchor="start" class="dt">32 ft</text><line x1="406" y1="308" x2="424.0" y2="308" class="dl"/><line x1="406" y1="180" x2="424.0" y2="180" class="dl"/><text x="50" y="332" class="sm">Schematic from the field sketch of 12/03/2026 · not a survey · lengths to be verified on site</text></svg></div>
+    <p class="unitnote" style="margin-top:8px"><a href="site-plan.png" target="_blank" rel="noopener" style="color:var(--steel);font-weight:600">Open the site plan full size</a></p>
+    <ul class="plan-keys">
+      <li><i style="background:var(--accent)"></i><span><b>Repair zone: 151 ft</b>53 ft to the left of the slip and 98 ft to the right, dug out by hand behind the wall.</span></li>
+      <li><i style="background:var(--muted);opacity:.6"></i><span><b>Boat slip: not included</b>The slip walls and everything under the house wait for your structural engineer's report. We'll price that separately.</span></li>
+      <li><i style="background:var(--water);border:1px solid var(--line)"></i><span><b>Slip opening: 24 ft</b>Slip runs 32 ft back under the deck; side walls are 4 ft wide.</span></li>
+    </ul>
   </div>
 </section>
 
@@ -527,7 +565,7 @@ const P = {
   ],
   cmp:[
     ["What it fixes","Fills the voids and stops the settling behind the existing wall","Replaces the wall: sheet piling behind it, then a new stone face"],
-    ["Length","About 140 ft along the water","About 200 ft, including returns (boat slip excluded)"],
+    ["Length","About 151 ft along the water (53 ft + 98 ft)","About 200 ft, including returns (boat slip excluded)"],
     ["Life expectancy","Several years; the old wall stays in place and keeps aging","Decades; built to current code"],
     ["Permit","Simpler repair permit (confirmed with the City and LCRA)","Full City of Austin site plan and building permit with engineered plans, up to 6 months"],
     ["Access","Hand work from the yard","From a barge on the lake"],
@@ -543,7 +581,7 @@ const P = {
   ],
   scope:[
     {name:"Site protection and mobilization", d:"Mobilize, tree and landscape protection, silt curtain and erosion controls", p:[7575,0]},
-    {name:"Dig out the settled areas", d:"By hand, about 140 ft behind the wall, about 2 ft wide by 3 ft deep on average, working around the tree roots", p:[16675,0]},
+    {name:"Dig out the settled areas", d:"By hand, about 151 ft behind the wall (53 ft + 98 ft), about 2 ft wide by 3 ft deep on average, working around the tree roots", p:[16675,0]},
     {name:"Flowable fill (allowance: 20 cubic yards)", d:"Cement and sand flowable fill pumped into the voids under and behind the wall", p:[16925,0]},
     {name:"Rock and select fill (allowance: 20 cubic yards)", d:"Washed rock and select fill placed and compacted behind the wall", p:[7475,0]},
     {name:"Filter fabric", d:"Non-woven filter fabric behind the wall, about 700 square feet", p:[2725,0]},
@@ -557,7 +595,7 @@ const P = {
     ["Non-woven filter fabric, installed","per square foot",4],
     ["Additional hand digging and labor","per man-hour",90],
     ["Extra pump day (if a second pour is needed)","per day",1750],
-    ["Repair beyond the 140 ft, same scope","per linear foot",400],
+    ["Repair beyond the 151 ft, same scope","per linear foot",400],
     ["New wall beyond the 200 ft budget","per linear foot",1500]
   ],
   units:["The repair price covers the allowances shown above. See the unit prices below for anything beyond them.",
@@ -625,7 +663,7 @@ function renderPage(){
   $("#heroEyebrow").textContent=`${C.name} · Proposal`;
   $("#heroLede").textContent=P.lede;
   $("#heroMeta").innerHTML=`<span>Prepared for <b>${esc(P.client.name)}</b></span><span>Property <b>${esc(P.client.property)}</b></span><span>Date <b>${fmtDate(P.date)}</b></span>`;
-  $("#heroStats").innerHTML=[[money(base(0)),"Repair, about 140 ft"],[money(base(1)),"New wall budget, about 200 ft"],["2 options","Repair · New wall"],["30% deposit","Balance in 2 progress draws"]].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+  $("#heroStats").innerHTML=[[money(base(0)),"Repair, about 151 ft"],[money(base(1)),"New wall budget, about 200 ft"],["2 options","Repair · New wall"],["30% deposit","Balance in 2 progress draws"]].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
   $("#ovBody").innerHTML=P.overview.map(p=>`<p>${esc(p)}</p>`).join("")+`<p class="sig"><b>${esc(C.rep)}</b>, ${esc(C.name)}<br>${esc(C.phone)} · ${esc(C.web)}</p>`;
   $("#benefits").innerHTML=P.benefits.map(b=>`<div class="benefit">${ICON[b.icon]}<h3>${esc(b.t)}</h3><p>${esc(b.d)}</p></div>`).join("");
   $("#cmpRows").innerHTML=P.cmp.map(([h,a,b])=>`<tr><th scope="row">${esc(h)}</th><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join("")
