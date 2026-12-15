@@ -370,7 +370,7 @@ body{margin:0}
           <a class="btn btn-ghost" href="#investment">View investment</a>
         </div>
       </div>
-      <div class="hero-shot"><img src="hole-after.jpg" alt="Rendering of the boathouse deck with new pressure-treated decking"><span class="tag">Rendering on your site photo</span></div>
+      <div class="hero-shot"><img src="hole-after.jpg?v=2" alt="Rendering of the boathouse deck with new pressure-treated decking"><span class="tag">Rendering on your site photo</span></div>
     </div>
     <div class="stats" id="heroStats"></div>
   </div>
@@ -570,7 +570,7 @@ function renderTotals(){
 }
 function show(id){
   const v=P.views.find(x=>x.id===id),c=$("#cmp");c.dataset.v=id;
-  $("#cmpA").src=id+"-after.jpg";$("#cmpA").alt="Rendering: "+v.n+" with new decking";
+  $("#cmpA").src=id+"-after.jpg?v=2";$("#cmpA").alt="Rendering: "+v.n+" with new decking";
   $("#cmpB").src=id+"-before.jpg";$("#cmpB").alt="Today: "+v.n;
   $("#cmpCap").innerHTML=`<b>${esc(v.n)}.</b> ${esc(v.c)}`;
   document.querySelectorAll("#cmpTabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.v===id));
